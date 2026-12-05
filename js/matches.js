@@ -5,7 +5,7 @@
    ===================================================================== */
 
 const SAMPLE_DATA = false;
-const LAST_SYNC = "04 December 2026, 01:53";
+const LAST_SYNC = "05 December 2026, 08:53";
 const CALENDAR_FILES = true;
 
 const MATCHES = [
