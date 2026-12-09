@@ -5,7 +5,7 @@
    ===================================================================== */
 
 const SAMPLE_DATA = false;
-const LAST_SYNC = "08 December 2026, 11:45";
+const LAST_SYNC = "09 December 2026, 12:30";
 const CALENDAR_FILES = true;
 
 const MATCHES = [
@@ -117,6 +117,7 @@ const MATCHES = [
   {"id": "7344954", "team": "3rd-xi", "date": "2026-09-05", "time": "12:30", "opponent": "Bognor Regis CC 3rd XI", "venue": "H", "competition": "Division 11 West (South)", "ground": "Hill Barn West", "result": "W", "us": "116-9 (40.0)", "them": "88 (19.3)", "summary": "Won by 28 runs", "scorecard": "https://broadwater.play-cricket.com/website/results/7344954"},
   {"id": "7496438", "team": "sunday", "date": "2026-09-06", "time": "13:30", "opponent": "Boxgrove CC Friendly XI", "venue": "H", "competition": "Friendly", "ground": "Broadwater Green", "result": "W", "us": "165-8 (35.0)", "them": "154 (31.4)", "summary": "Won by 11 runs", "scorecard": "https://broadwater.play-cricket.com/website/results/7496438"},
   {"id": "7809733", "team": "1st-xi", "date": "2027-04-17", "time": "12:30", "opponent": "Findon CC 1st XI", "venue": "A", "competition": "Friendly", "ground": "Findon Cricket Club", "result": "", "us": "", "them": "", "summary": "", "scorecard": "https://broadwater.play-cricket.com/website/results/7809733"},
+  {"id": "7827478", "team": "1st-xi", "date": "2027-04-24", "time": "12:30", "opponent": "Southwater CC 1st XI", "venue": "A", "competition": "Friendly", "ground": "Southwater Cricket Club", "result": "", "us": "", "them": "", "summary": "", "scorecard": "https://broadwater.play-cricket.com/website/results/7827478"},
   {"id": "7785128", "team": "1st-xi", "date": "2027-05-01", "time": "", "opponent": "Portslade CC 1st XI", "venue": "H", "competition": "Friendly", "ground": "Broadwater Green", "result": "", "us": "", "them": "", "summary": "", "scorecard": "https://broadwater.play-cricket.com/website/results/7785128"},
   {"id": "7792611", "team": "sunday", "date": "2027-05-23", "time": "", "opponent": "Steyning Rebels CC 1st XI", "venue": "H", "competition": "Friendly", "ground": "Broadwater Green", "result": "", "us": "", "them": "", "summary": "", "scorecard": "https://broadwater.play-cricket.com/website/results/7792611"},
   {"id": "7802715", "team": "sunday", "date": "2027-06-13", "time": "", "opponent": "Worthing Chargers CC Friendly XI", "venue": "H", "competition": "Friendly", "ground": "Broadwater Green", "result": "", "us": "", "them": "", "summary": "", "scorecard": "https://broadwater.play-cricket.com/website/results/7802715"},
