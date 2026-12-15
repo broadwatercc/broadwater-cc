@@ -5,7 +5,7 @@
    ===================================================================== */
 
 const SAMPLE_DATA = false;
-const LAST_SYNC = "14 December 2026, 15:25";
+const LAST_SYNC = "15 December 2026, 20:07";
 const CALENDAR_FILES = true;
 
 const MATCHES = [
@@ -115,6 +115,7 @@ const MATCHES = [
   {"id": "7343171", "team": "1st-xi", "date": "2026-09-05", "time": "12:30", "opponent": "Burgess Hill CC 1st XI", "venue": "A", "competition": "Division 4 West", "ground": "St Johns Park, Burgess Hill, Sussex", "result": "L", "us": "99 (28.1)", "them": "307-4 (45)", "summary": "Lost by 208 runs", "scorecard": "https://broadwater.play-cricket.com/website/results/7343171"},
   {"id": "7344431", "team": "2nd-xi", "date": "2026-09-05", "time": "12:30", "opponent": "Horsham Trinity CC 2nd XI", "venue": "H", "competition": "Division 9 West", "ground": "Broadwater Green", "result": "L", "us": "148 (38.5)", "them": "149-9 (30.2)", "summary": "Lost by 1 wicket", "scorecard": "https://broadwater.play-cricket.com/website/results/7344431"},
   {"id": "7344954", "team": "3rd-xi", "date": "2026-09-05", "time": "12:30", "opponent": "Bognor Regis CC 3rd XI", "venue": "H", "competition": "Division 11 West (South)", "ground": "Hill Barn West", "result": "W", "us": "116-9 (40.0)", "them": "88 (19.3)", "summary": "Won by 28 runs", "scorecard": "https://broadwater.play-cricket.com/website/results/7344954"},
+  {"id": "7756499", "team": "sunday", "date": "2026-09-06", "time": "", "opponent": "Eartham House CC Eartham and Boxgrove XI", "venue": "H", "competition": "Friendly", "ground": "Broadwater Green", "result": "W", "us": "165-8 (35)", "them": "154 (31.4)", "summary": "Won by 11 runs", "scorecard": "https://broadwater.play-cricket.com/website/results/7756499"},
   {"id": "7496438", "team": "sunday", "date": "2026-09-06", "time": "13:30", "opponent": "Boxgrove CC Friendly XI", "venue": "H", "competition": "Friendly", "ground": "Broadwater Green", "result": "W", "us": "165-8 (35.0)", "them": "154 (31.4)", "summary": "Won by 11 runs", "scorecard": "https://broadwater.play-cricket.com/website/results/7496438"},
   {"id": "7809733", "team": "1st-xi", "date": "2027-04-17", "time": "12:30", "opponent": "Findon CC 1st XI", "venue": "A", "competition": "Friendly", "ground": "Findon Cricket Club", "result": "", "us": "", "them": "", "summary": "", "scorecard": "https://broadwater.play-cricket.com/website/results/7809733"},
   {"id": "7827478", "team": "1st-xi", "date": "2027-04-24", "time": "12:30", "opponent": "Southwater CC 1st XI", "venue": "A", "competition": "Friendly", "ground": "Southwater Cricket Club", "result": "", "us": "", "them": "", "summary": "", "scorecard": "https://broadwater.play-cricket.com/website/results/7827478"},
